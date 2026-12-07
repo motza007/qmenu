@@ -88,12 +88,16 @@ public final class AppLang {
         m.put("Dine anywhere offline — unlimited Thai/EN menu translations, allergen flags, calorie macros & order cards.", "ทานข้าวนอกบ้านมั่นใจไร้กังวล — สแกนเมนูไม่จำกัด เช็กสารก่อภูมิแพ้ คำนวณแคลอรี และการ์ดสั่งอาหารออฟไลน์");
         m.put("Unlimited Thai & English menu OCR translations", "สแกนแปลเมนูไทย/อังกฤษแบบออฟไลน์ได้ไม่จำกัด");
         m.put("Instant Halal, Peanut, Seafood, Dairy & Gluten warnings", "แจ้งเตือนส่วนผสมต้องห้ามและสารก่อภูมิแพ้อัตโนมัติ");
-        m.put("100% offline privacy — zero ads or roaming data needed", "ใช้งานได้ 100% ไม่ง้อเน็ต ไร้โฆษณาขณะเดินทาง");
+        m.put("Ad-free forever & works anywhere offline", "ไร้โฆษณาถาวร ใช้งานได้ทุกที่แม้ออฟไลน์");
         m.put("Buy Lifetime Pro (%s)", "ซื้อสิทธิ์ Pro ตลอดชีพ (%s)");
 
         m.put("Checking Play Store...", "กำลังตรวจสอบ Play Store...");
         m.put("Play Store unavailable offline — check connection to buy or restore", "ไม่สามารถเชื่อมต่อ Play Store ได้ — กรุณาเช็กอินเทอร์เน็ตเพื่อซื้อหรือกู้คืนสิทธิ์");
         m.put("Pro license restored!", "กู้คืนสิทธิ์ Pro เรียบร้อยแล้ว!");
+        m.put("Pro unlocked!", "ปลดล็อกสิทธิ์ Pro เรียบร้อยแล้ว!");
+        m.put("Watch Ad for +2 Free Credits", "ดูโฆษณาสั้น รับเพิ่ม +2 ครั้งฟรี");
+        m.put("Earned +2 free credits!", "รับสิทธิ์เพิ่มฟรี +2 ครั้งแล้ว!");
+        m.put("Ad loading... please try again in a moment", "กำลังโหลดโฆษณา กรุณาลองอีกครั้งสักครู่");
         m.put("No previous purchase found for this Google account", "ไม่พบประวัติการสั่งซื้อในบัญชี Google นี้");
         m.put("Camera permission is required to scan menus", "ต้องอนุญาตใช้กล้องเพื่อถ่ายรูปเมนูอาหาร");
         m.put("Daily free limit (5/5) reached — Unlock Pro for unlimited scans", "ใช้สิทธิ์สแกนฟรีครบ 5 ครั้งวันนี้แล้ว — ปลดล็อก Pro เพื่อสแกนไม่จำกัด");
